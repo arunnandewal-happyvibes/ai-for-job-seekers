@@ -1,0 +1,18 @@
+# AI for Job Seekers
+
+A hands-on video capsule on using free AI tools (ChatGPT, Gemini, Google Docs and Sheets) in a job search, honestly and safely.
+
+Each topic has its own folder with:
+- a presentation deck (`.pptx`)
+- a running workbook (`.docx`) with tool links, ready-to-use prompts, expected outputs and learnings
+- a `samples/` folder with any sample material used in the exercises
+
+## Topics
+
+| Folder | Topic |
+|---|---|
+| `01-read-the-jd-like-a-recruiter` | Decode a job description: must-haves, nice-to-haves, and the data to strip before pasting into AI |
+
+More topics will be added here as they are published.
+
+Prerequisites: a current resume and a target role.
