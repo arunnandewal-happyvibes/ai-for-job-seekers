@@ -12,6 +12,7 @@ Each topic has its own folder with:
 | Folder | Topic |
 |---|---|
 | `01-read-the-jd-like-a-recruiter` | Decode a job description: must-haves, nice-to-haves, and the data to strip before pasting into AI |
+| `02-every-line-earned` | Evidence for each résumé claim, the honesty line, and cross-questioning your résumé with voice mode |
 
 More topics will be added here as they are published.
 
