@@ -14,6 +14,7 @@ Each topic has its own folder with:
 | `01-read-the-jd-like-a-recruiter` | Decode a job description: must-haves, nice-to-haves, and the data to strip before pasting into AI |
 | `02-every-line-earned` | Evidence for each résumé claim, the honesty line, and cross-questioning your résumé with voice mode |
 | `03-one-resume-one-role` | Tailor one résumé to one real job description with AI, line-edit it so every claim stays true, and know when to stop |
+| `04-profile-that-pulls` | Audit and rewrite a LinkedIn profile to match your honest résumé, aim it at real postings, and keep every claim provable |
 
 More topics will be added here as they are published.
 
