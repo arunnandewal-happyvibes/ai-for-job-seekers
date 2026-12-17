@@ -16,6 +16,7 @@ Each topic has its own folder with:
 | `03-one-resume-one-role` | Tailor one résumé to one real job description with AI, line-edit it so every claim stays true, and know when to stop |
 | `04-profile-that-pulls` | Audit and rewrite a LinkedIn profile to match your honest résumé, aim it at real postings, and keep every claim provable |
 | `05-track-every-apply` | Build an AI-assisted application tracker with honest follow-ups, and a debrief folder you fill by voice after every interview |
+| `06-star-from-real-life` | Turn real moments into STAR stories with AI as interviewer, check every claim, and plan stories for three real postings |
 
 More topics will be added here as they are published.
 
