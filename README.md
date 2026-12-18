@@ -17,6 +17,7 @@ Each topic has its own folder with:
 | `04-profile-that-pulls` | Audit and rewrite a LinkedIn profile to match your honest résumé, aim it at real postings, and keep every claim provable |
 | `05-track-every-apply` | Build an AI-assisted application tracker with honest follow-ups, and a debrief folder you fill by voice after every interview |
 | `06-star-from-real-life` | Turn real moments into STAR stories with AI as interviewer, check every claim, and plan stories for three real postings |
+| `07-pressure-test` | Stay steady under follow-ups and pushback, and build a NotebookLM interview guide per posting from your own documents |
 
 More topics will be added here as they are published.
 
